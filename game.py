@@ -19,8 +19,8 @@ else:
 reactor_problem=input("OH NO! your reactor is unstablizing you must run to the reactor chamber and repair the reactor.do you do it?").lower()
 
 if reactor_problem == "yes":
-    print("you have a wrench but it is a tretouris you must go through a bunch of wires to reach the problem and you manage to fix it")
+    print("you have a wrench but it is a tretouris you must go through a bunch of wires to reach the problem and you manage to fix it? y/n ").lower()
 elif reactor_problem == "no":
-    print("you use the reactor control switch to emeregency power off the reactor you are a whimp")
+    print("you use the reactor control switch to emeregency power off the reactor you are a whimp.").lower()
 else:
     replay=input("OH NO! your reactor is unstablizing you must run to the reactor chamber and repair the reactor.do you do it?")
