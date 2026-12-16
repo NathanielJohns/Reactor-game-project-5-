@@ -1,4 +1,4 @@
-import death
+import death.py
 play = input("Would you like to play a game with me? y/n ").lower()
 
 if play == "y":
