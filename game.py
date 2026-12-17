@@ -1,4 +1,4 @@
-import death.py
+import Death
 play = input("Would you like to play a game with me? y/n ").lower()
 
 if play == "y":
@@ -18,10 +18,11 @@ elif play == "n":
 else:
     print("Please enter yes or no.")
 reactor_problem=input("OH NO! your reactor is unstablizing you must run to the reactor chamber and repair the reactor.do you do it?").lower()
-if death == 1 
-print("good job you did it you survived ")
-if death == 2 
-exit()
+if Death.is_player_dead() == False:
+    print("good job you did it you survived ")
+    if Death.is_player_dead():
+        print("You have died.")
+        exit()
 if reactor_problem == "yes":
     print("you have a wrench but it is a tretouris you must go through a bunch of wires to reach the problem and you manage to fix it? y/n ").lower()
 elif reactor_problem == "no":
